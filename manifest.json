@@ -1,0 +1,426 @@
+{
+  "residents": [
+    {
+      "id": 1,
+      "slug": "mochi_cat",
+      "name": "麻糬貓",
+      "theme": "餐飲美食",
+      "unlock": "初始加入",
+      "card_path": "residents_cards/no01_mochi_cat_麻糬貓.png",
+      "sprite_path": "residents_sprites/no01_mochi_cat_麻糬貓.png"
+    },
+    {
+      "id": 2,
+      "slug": "leaf_frog",
+      "name": "葉子蛙",
+      "theme": "交通通勤",
+      "unlock": "初始加入",
+      "card_path": "residents_cards/no02_leaf_frog_葉子蛙.png",
+      "sprite_path": "residents_sprites/no02_leaf_frog_葉子蛙.png"
+    },
+    {
+      "id": 3,
+      "slug": "toast_bear",
+      "name": "吐司熊",
+      "theme": "娛樂／休閒",
+      "unlock": "初始加入",
+      "card_path": "residents_cards/no03_toast_bear_吐司熊.png",
+      "sprite_path": "residents_sprites/no03_toast_bear_吐司熊.png"
+    },
+    {
+      "id": 4,
+      "slug": "pudding_shiba",
+      "name": "布丁柴犬",
+      "theme": "居住／水電房租",
+      "unlock": "累積簽到 3 天",
+      "card_path": "residents_cards/no04_pudding_shiba_布丁柴犬.png",
+      "sprite_path": "residents_sprites/no04_pudding_shiba_布丁柴犬.png"
+    },
+    {
+      "id": 5,
+      "slug": "pearl_penguin",
+      "name": "珍珠企鵝",
+      "theme": "午茶／手搖飲",
+      "unlock": "累積簽到 7 天",
+      "card_path": "residents_cards/no05_pearl_penguin_珍珠企鵝.png",
+      "sprite_path": "residents_sprites/no05_pearl_penguin_珍珠企鵝.png"
+    },
+    {
+      "id": 6,
+      "slug": "onigiri_hamster",
+      "name": "飯糰倉鼠",
+      "theme": "購物／日用",
+      "unlock": "累積簽到 14 天",
+      "card_path": "residents_cards/no06_onigiri_hamster_飯糰倉鼠.png",
+      "sprite_path": "residents_sprites/no06_onigiri_hamster_飯糰倉鼠.png"
+    },
+    {
+      "id": 7,
+      "slug": "cloud_capybara",
+      "name": "雲朵水豚",
+      "theme": "儲蓄／預算達標",
+      "unlock": "累積簽到 30 天",
+      "card_path": "residents_cards/no07_cloud_capybara_雲朵水豚.png",
+      "sprite_path": "residents_sprites/no07_cloud_capybara_雲朵水豚.png"
+    },
+    {
+      "id": 8,
+      "slug": "honey_hedgehog",
+      "name": "蜂蜜刺蝟",
+      "theme": "醫療／保健",
+      "unlock": "累積簽到 45 天",
+      "card_path": "residents_cards/no08_honey_hedgehog_蜂蜜刺蝟.png",
+      "sprite_path": "residents_sprites/no08_honey_hedgehog_蜂蜜刺蝟.png"
+    },
+    {
+      "id": 9,
+      "slug": "matcha_owl",
+      "name": "抹茶貓頭鷹",
+      "theme": "學習／書籍進修",
+      "unlock": "累積簽到 60 天",
+      "card_path": "residents_cards/no09_matcha_owl_抹茶貓頭鷹.png",
+      "sprite_path": "residents_sprites/no09_matcha_owl_抹茶貓頭鷹.png"
+    },
+    {
+      "id": 10,
+      "slug": "strawberry_bunny",
+      "name": "草莓兔兔",
+      "theme": "美妝／服飾穿搭",
+      "unlock": "累積簽到 75 天",
+      "card_path": "residents_cards/no10_strawberry_bunny_草莓兔兔.png",
+      "sprite_path": "residents_sprites/no10_strawberry_bunny_草莓兔兔.png"
+    },
+    {
+      "id": 11,
+      "slug": "dango_seal",
+      "name": "糰子海豹",
+      "theme": "寵物／毛孩花費",
+      "unlock": "累積簽到 90 天",
+      "card_path": "residents_cards/no11_dango_seal_糰子海豹.png",
+      "sprite_path": "residents_sprites/no11_dango_seal_糰子海豹.png"
+    },
+    {
+      "id": 12,
+      "slug": "chestnut_squirrel",
+      "name": "栗子松鼠",
+      "theme": "社交／送禮紅包",
+      "unlock": "累積簽到 105 天",
+      "card_path": "residents_cards/no12_chestnut_squirrel_栗子松鼠.png",
+      "sprite_path": "residents_sprites/no12_chestnut_squirrel_栗子松鼠.png"
+    },
+    {
+      "id": 13,
+      "slug": "croissant_otter",
+      "name": "可頌水獺",
+      "theme": "進階幫手・烘焙迷",
+      "unlock": "麵包坊 Lv.5 解鎖",
+      "card_path": "residents_cards/no13_croissant_otter_可頌水獺.png",
+      "sprite_path": "residents_sprites/no13_croissant_otter_可頌水獺.png"
+    },
+    {
+      "id": 14,
+      "slug": "sakura_sparrow",
+      "name": "櫻花麻雀",
+      "theme": "春季限定・賞花客",
+      "unlock": "春季記帳滿 5 天",
+      "card_path": "residents_cards/no14_sakura_sparrow_櫻花麻雀.png",
+      "sprite_path": "residents_sprites/no14_sakura_sparrow_櫻花麻雀.png"
+    },
+    {
+      "id": 15,
+      "slug": "caramel_koala",
+      "name": "焦糖無尾熊",
+      "theme": "省錢成就・慢活派",
+      "unlock": "連續 7 天不超支",
+      "card_path": "residents_cards/no15_caramel_koala_焦糖無尾熊.png",
+      "sprite_path": "residents_sprites/no15_caramel_koala_焦糖無尾熊.png"
+    },
+    {
+      "id": 16,
+      "slug": "starry_whale",
+      "name": "星空小鯨",
+      "theme": "島嶼解鎖・夢幻訪客",
+      "unlock": "解鎖第 2 座新島嶼",
+      "card_path": "residents_cards/no16_starry_whale_星空小鯨.png",
+      "sprite_path": "residents_sprites/no16_starry_whale_星空小鯨.png"
+    },
+    {
+      "id": 17,
+      "slug": "puff_sheep",
+      "name": "泡芙小羊",
+      "theme": "宵夜彩蛋・暖心伴",
+      "unlock": "午夜後記下宵夜",
+      "card_path": "residents_cards/no17_puff_sheep_泡芙小羊.png",
+      "sprite_path": "residents_sprites/no17_puff_sheep_泡芙小羊.png"
+    },
+    {
+      "id": 18,
+      "slug": "snowball_polar_bear",
+      "name": "雪球白熊",
+      "theme": "冬季限定・怕冷鬼",
+      "unlock": "冬季記帳滿 5 天",
+      "card_path": "residents_cards/no18_snowball_polar_bear_雪球白熊.png",
+      "sprite_path": "residents_sprites/no18_snowball_polar_bear_雪球白熊.png"
+    },
+    {
+      "id": 19,
+      "slug": "xiaolongbao_cat",
+      "name": "小籠包貓咪",
+      "theme": "台灣美食・蒸籠控",
+      "unlock": "餐飲累積 20 筆",
+      "card_path": "residents_cards/no19_xiaolongbao_cat_小籠包貓咪.png",
+      "sprite_path": "residents_sprites/no19_xiaolongbao_cat_小籠包貓咪.png"
+    },
+    {
+      "id": 20,
+      "slug": "sweet_potato_corgi",
+      "name": "地瓜球柯基",
+      "theme": "夜市彩蛋・嘴饞鬼",
+      "unlock": "晚間夜市點心 3 次",
+      "card_path": "residents_cards/no20_sweet_potato_corgi_地瓜球柯基.png",
+      "sprite_path": "residents_sprites/no20_sweet_potato_corgi_地瓜球柯基.png"
+    },
+    {
+      "id": 21,
+      "slug": "pineapple_cake_fox",
+      "name": "鳳梨酥狐狸",
+      "theme": "伴手禮・好運來",
+      "unlock": "伴手禮／送禮消費",
+      "card_path": "residents_cards/no21_pineapple_cake_fox_鳳梨酥狐狸.png",
+      "sprite_path": "residents_sprites/no21_pineapple_cake_fox_鳳梨酥狐狸.png"
+    },
+    {
+      "id": 22,
+      "slug": "pomelo_deer",
+      "name": "柚子小鹿",
+      "theme": "中秋限定・賞月客",
+      "unlock": "中秋前後記帳 3 天",
+      "card_path": "residents_cards/no22_pomelo_deer_柚子小鹿.png",
+      "sprite_path": "residents_sprites/no22_pomelo_deer_柚子小鹿.png"
+    },
+    {
+      "id": 23,
+      "slug": "sky_lantern_bear",
+      "name": "天燈小熊",
+      "theme": "節慶彩蛋・許願星",
+      "unlock": "新年或首次許願池",
+      "card_path": "residents_cards/no23_sky_lantern_bear_天燈小熊.png",
+      "sprite_path": "residents_sprites/no23_sky_lantern_bear_天燈小熊.png"
+    },
+    {
+      "id": 24,
+      "slug": "mango_ice_duck",
+      "name": "芒果冰鴨鴨",
+      "theme": "夏季限定・消暑派",
+      "unlock": "夏季飲料冰品 5 筆",
+      "card_path": "residents_cards/no24_mango_ice_duck_芒果冰鴨鴨.png",
+      "sprite_path": "residents_sprites/no24_mango_ice_duck_芒果冰鴨鴨.png"
+    },
+    {
+      "id": 25,
+      "slug": "red_envelope_cat",
+      "name": "紅包招財貓",
+      "theme": "1月・新年開運",
+      "unlock": "1月記帳滿 3 天",
+      "card_path": "residents_cards/no25_red_envelope_cat_紅包招財貓.png",
+      "sprite_path": "residents_sprites/no25_red_envelope_cat_紅包招財貓.png"
+    },
+    {
+      "id": 26,
+      "slug": "tangyuan_bunny",
+      "name": "湯圓兔子",
+      "theme": "2月・元宵情人節",
+      "unlock": "2月甜點／約會 2 筆",
+      "card_path": "residents_cards/no26_tangyuan_bunny_湯圓兔子.png",
+      "sprite_path": "residents_sprites/no26_tangyuan_bunny_湯圓兔子.png"
+    },
+    {
+      "id": 27,
+      "slug": "daifuku_mouse",
+      "name": "草莓大福鼠",
+      "theme": "3月・草莓季彩蛋",
+      "unlock": "3月午茶／草莓 3 筆",
+      "card_path": "residents_cards/no27_daifuku_mouse_草莓大福鼠.png",
+      "sprite_path": "residents_sprites/no27_daifuku_mouse_草莓大福鼠.png"
+    },
+    {
+      "id": 28,
+      "slug": "easter_egg_chick",
+      "name": "彩蛋小雞",
+      "theme": "4月・兒童復活節",
+      "unlock": "4月累積簽到 5 天",
+      "card_path": "residents_cards/no28_easter_egg_chick_彩蛋小雞.png",
+      "sprite_path": "residents_sprites/no28_easter_egg_chick_彩蛋小雞.png"
+    },
+    {
+      "id": 29,
+      "slug": "carnation_sheep",
+      "name": "康乃馨綿羊",
+      "theme": "5月・感恩母親節",
+      "unlock": "5月送禮／聚餐消費",
+      "card_path": "residents_cards/no29_carnation_sheep_康乃馨綿羊.png",
+      "sprite_path": "residents_sprites/no29_carnation_sheep_康乃馨綿羊.png"
+    },
+    {
+      "id": 30,
+      "slug": "zongzi_dino",
+      "name": "肉粽恐龍",
+      "theme": "6月・端午香包",
+      "unlock": "端午節前後記帳 3 天",
+      "card_path": "residents_cards/no30_zongzi_dino_肉粽恐龍.png",
+      "sprite_path": "residents_sprites/no30_zongzi_dino_肉粽恐龍.png"
+    },
+    {
+      "id": 31,
+      "slug": "slippers_black_bear",
+      "name": "藍白拖黑熊",
+      "theme": "7月・台灣本土",
+      "unlock": "7月連續 3 天同步載具",
+      "card_path": "residents_cards/no31_slippers_black_bear_藍白拖黑熊.png",
+      "sprite_path": "residents_sprites/no31_slippers_black_bear_藍白拖黑熊.png"
+    },
+    {
+      "id": 32,
+      "slug": "star_weaver_fox",
+      "name": "織星小狐",
+      "theme": "8月・七夕星願",
+      "unlock": "8月週預算達標",
+      "card_path": "residents_cards/no32_star_weaver_fox_織星小狐.png",
+      "sprite_path": "residents_sprites/no32_star_weaver_fox_織星小狐.png"
+    },
+    {
+      "id": 33,
+      "slug": "stinky_tofu_shiba",
+      "name": "臭豆腐柴犬",
+      "theme": "9月・夜市必吃",
+      "unlock": "9月晚間餐飲 3 筆",
+      "card_path": "residents_cards/no33_stinky_tofu_shiba_臭豆腐柴犬.png",
+      "sprite_path": "residents_sprites/no33_stinky_tofu_shiba_臭豆腐柴犬.png"
+    },
+    {
+      "id": 34,
+      "slug": "pumpkin_owl",
+      "name": "南瓜貓頭鷹",
+      "theme": "10月・萬聖節",
+      "unlock": "10/25-31 記帳 3 天",
+      "card_path": "residents_cards/no34_pumpkin_owl_南瓜貓頭鷹.png",
+      "sprite_path": "residents_sprites/no34_pumpkin_owl_南瓜貓頭鷹.png"
+    },
+    {
+      "id": 35,
+      "slug": "hotspring_monkey",
+      "name": "溫泉猴寶寶",
+      "theme": "11月・台灣泡湯",
+      "unlock": "11月儲蓄達標或升級",
+      "card_path": "residents_cards/no35_hotspring_monkey_溫泉猴寶寶.png",
+      "sprite_path": "residents_sprites/no35_hotspring_monkey_溫泉猴寶寶.png"
+    },
+    {
+      "id": 36,
+      "slug": "gingerbread_reindeer",
+      "name": "薑餅麋鹿",
+      "theme": "12月・聖誕跨年",
+      "unlock": "12月記帳滿 5 天",
+      "card_path": "residents_cards/no36_gingerbread_reindeer_薑餅麋鹿.png",
+      "sprite_path": "residents_sprites/no36_gingerbread_reindeer_薑餅麋鹿.png"
+    }
+  ],
+  "buildings": [
+    {
+      "id": 1,
+      "slug": "cat_bakery",
+      "name": "貓咪麵包坊",
+      "category": "餐飲美食",
+      "card_path": "buildings_cards/b01_cat_bakery_貓咪麵包坊.png",
+      "sprite_path": "buildings_sprites/b01_cat_bakery_貓咪麵包坊.png"
+    },
+    {
+      "id": 2,
+      "slug": "forest_station",
+      "name": "森林小車站",
+      "category": "交通通勤",
+      "card_path": "buildings_cards/b02_forest_station_森林小車站.png",
+      "sprite_path": "buildings_sprites/b02_forest_station_森林小車站.png"
+    },
+    {
+      "id": 3,
+      "slug": "sunny_park",
+      "name": "陽光公園",
+      "category": "娛樂／休閒",
+      "card_path": "buildings_cards/b03_sunny_park_陽光公園.png",
+      "sprite_path": "buildings_sprites/b03_sunny_park_陽光公園.png"
+    },
+    {
+      "id": 4,
+      "slug": "cream_apartment",
+      "name": "奶油公寓小屋",
+      "category": "居住／水電房租",
+      "card_path": "buildings_cards/b04_cream_apartment_奶油公寓小屋.png",
+      "sprite_path": "buildings_sprites/b04_cream_apartment_奶油公寓小屋.png"
+    },
+    {
+      "id": 5,
+      "slug": "cozy_cafe",
+      "name": "溫馨咖啡館",
+      "category": "午茶／手搖飲",
+      "card_path": "buildings_cards/b05_cozy_cafe_溫馨咖啡館.png",
+      "sprite_path": "buildings_sprites/b05_cozy_cafe_溫馨咖啡館.png"
+    },
+    {
+      "id": 6,
+      "slug": "warm_general_store",
+      "name": "暖心雜貨舖",
+      "category": "購物／日用",
+      "card_path": "buildings_cards/b06_warm_general_store_暖心雜貨舖.png",
+      "sprite_path": "buildings_sprites/b06_warm_general_store_暖心雜貨舖.png"
+    },
+    {
+      "id": 7,
+      "slug": "sakura_hotspring",
+      "name": "櫻花溫泉旅宿",
+      "category": "儲蓄／預算達標",
+      "card_path": "buildings_cards/b07_sakura_hotspring_櫻花溫泉旅宿.png",
+      "sprite_path": "buildings_sprites/b07_sakura_hotspring_櫻花溫泉旅宿.png"
+    },
+    {
+      "id": 8,
+      "slug": "herb_forest_clinic",
+      "name": "草藥森林診所",
+      "category": "醫療／保健",
+      "card_path": "buildings_cards/b08_herb_forest_clinic_草藥森林診所.png",
+      "sprite_path": "buildings_sprites/b08_herb_forest_clinic_草藥森林診所.png"
+    },
+    {
+      "id": 9,
+      "slug": "treehole_library",
+      "name": "樹洞圖書館",
+      "category": "學習／書籍進修",
+      "card_path": "buildings_cards/b09_treehole_library_樹洞圖書館.png",
+      "sprite_path": "buildings_sprites/b09_treehole_library_樹洞圖書館.png"
+    },
+    {
+      "id": 10,
+      "slug": "marshmallow_tailor",
+      "name": "棉花糖裁縫舖",
+      "category": "美妝／服飾穿搭",
+      "card_path": "buildings_cards/b10_marshmallow_tailor_棉花糖裁縫舖.png",
+      "sprite_path": "buildings_sprites/b10_marshmallow_tailor_棉花糖裁縫舖.png"
+    },
+    {
+      "id": 11,
+      "slug": "paw_treat_house",
+      "name": "肉球點心屋",
+      "category": "寵物／毛孩花費",
+      "card_path": "buildings_cards/b11_paw_treat_house_肉球點心屋.png",
+      "sprite_path": "buildings_sprites/b11_paw_treat_house_肉球點心屋.png"
+    },
+    {
+      "id": 12,
+      "slug": "star_post_office",
+      "name": "星星花語郵局",
+      "category": "社交／送禮紅包",
+      "card_path": "buildings_cards/b12_star_post_office_星星花語郵局.png",
+      "sprite_path": "buildings_sprites/b12_star_post_office_星星花語郵局.png"
+    }
+  ]
+}
